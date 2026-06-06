@@ -26,7 +26,7 @@ Source: [Kaggle - Olist Brazilian E-Commerce](https://www.kaggle.com/datasets/ol
 MySQL 8.0 | Tableau Public
 
 ## Dashboard
-[Olist E-Commerce Performance Dashboard](https://public.tableau.com/app/profile/chiranjith.pradeep/viz/Book1_17807556539590/Dashboard1)
+[Olist E-Commerce Performance Dashboard](https://public.tableau.com/app/profile/chiranjith.pradeep/viz/OlistE-CommercePerformanceDashboard_17807558861750/Dashboard1)
 
 ## Files
 - `analysis.sql` — all 10 business-focused SQL queries
